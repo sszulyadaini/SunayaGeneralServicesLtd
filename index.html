@@ -3,156 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>404 - Sunaya General Services Ltd</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html,
-    body {
-      width: 100%;
-      height: 100%;
-      margin: 0;
-    }
-
-    body {
-      overflow: hidden;
-      background: #F5F5F5;
-      color: #000000;
-      font-family: Inter, Helvetica, Arial, sans-serif;
-    }
-
-    .sidebar {
-      position: fixed;
-      inset: 0 auto 0 0;
-      z-index: 1;
-      display: flex;
-      width: 45px;
-      align-items: flex-end;
-      justify-content: center;
-      padding: 24px 0;
-      background: #000000;
-      color: #FFFFFF;
-    }
-
-    .sidebar-label {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      writing-mode: vertical-rl;
-      transform: rotate(180deg);
-      white-space: nowrap;
-    }
-
-    .company-name {
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-    }
-
-    .divider {
-      width: 1px;
-      height: 28px;
-      background: #777777;
-    }
-
-    .page-label {
-      font-size: 8px;
-      letter-spacing: 1px;
-    }
-
-    main {
-      display: flex;
-      width: calc(100% - 45px);
-      height: 100vh;
-      height: 100svh;
-      margin-left: 45px;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      text-align: center;
-    }
-
-    .message {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 120px;
-      font-weight: 800;
-      line-height: 0.95;
-    }
-
-    h2 {
-      margin: -10px 0 18px;
-      color: #4A4A4A;
-      font-size: 24px;
-      font-weight: 400;
-      line-height: 1.3;
-    }
-
-    .description {
-      margin: 0;
-      color: #9E9E9E;
-      font-size: 16px;
-      line-height: 1.5;
-    }
-
-    .detail {
-      margin: 0 0 30px;
-      color: #333333;
-      font-size: 12px;
-      line-height: 1.5;
-    }
-
-    .home-link {
-      display: inline-block;
-      padding: 12px 24px;
-      background: #000000;
-      color: #FFFFFF;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      text-decoration: none;
-      text-transform: uppercase;
-    }
-
-    .home-link:focus-visible {
-      outline: 2px solid #4A4A4A;
-      outline-offset: 4px;
-    }
-
-    @media (max-width: 600px) {
-      h1 {
-        font-size: 80px;
-      }
-
-      h2 {
-        font-size: 20px;
-      }
-    }
-  </style>
+  <title>Sunaya General Services Ltd | RC 7484244</title>
+  <meta name="description" content="Sunaya General Services Ltd provides Moniepoint POS, bill payment, digital advisory, corporate disbursement and Starlink solutions.">
+  <meta name="theme-color" content="#176b87">
+  <meta property="og:title" content="Sunaya General Services Ltd | RC 7484244">
+  <meta property="og:description" content="Reliable payments, digital, corporate and connectivity services.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <aside class="sidebar" aria-label="Sunaya General Services Ltd, 404 page">
-    <div class="sidebar-label">
-      <span class="company-name">SUNAYA GENERAL SERVICES LTD</span>
-      <span class="divider" aria-hidden="true"></span>
-      <span class="page-label">404 PAGE</span>
-    </div>
-  </aside>
+  <header class="nav-shell" id="navShell">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sunaya General Services home">
+        <span class="brand-mark"><i class="fa-solid fa-s"></i></span>
+        <span><strong>SUNAYA</strong><small>General Services Ltd</small><small>RC 7484244</small></span>
+      </a>
+      <button class="hamburger" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <div class="theme-control" aria-label="Choose color theme">
+        <button class="theme-dot" type="button" data-theme="white" aria-label="White theme" title="White"></button>
+        <button class="theme-dot" type="button" data-theme="dark" aria-label="Black theme" title="Black"></button>
+        <button class="theme-dot" type="button" data-theme="blue" aria-label="Blue theme" title="Blue"></button>
+        <button class="theme-dot" type="button" data-theme="green" aria-label="Green theme" title="Green"></button>
+        <button class="theme-dot" type="button" data-theme="cyan" aria-label="Cyan theme" title="Cyan"></button>
+      </div>
+      <a class="nav-cta" href="#contact">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+    </nav>
+  </header>
 
   <main>
-    <section class="message" aria-labelledby="error-title">
-      <h1>404</h1>
-      <h2 id="error-title">Oops, This Page Not Found!</h2>
-      <p class="description">The link might be corrupted,</p>
-      <p class="detail">or the page may have been removed</p>
-      <a class="home-link" href="/">GO BACK HOME</a>
+    <section class="hero" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-inner">
+        <div class="slides" aria-live="polite">
+          <article class="slide active">
+            <div class="hero-copy"><span class="kicker">Business & payments</span><h1>Moniepoint BRM &amp; <em>POS Services</em></h1><p>Agent onboarding, POS operations, terminals and dependable escalation support.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact" data-service="Moniepoint BRM & POS">Request Service <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-glass" href="#contact">Contact Us</a></div></div>
+            <div class="hero-visual"><div class="visual-ring"></div><div class="visual-card"><i class="fa-solid fa-credit-card"></i><span>Payment solutions</span></div></div>
+          </article>
+          <article class="slide">
+            <div class="hero-copy"><span class="kicker">Everyday utilities</span><h1>Bill Payments &amp; <em>Utilities</em></h1><p>Fast support for tokens, subscriptions, airtime, data and essential payments.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact" data-service="Bill Payments">Request Service <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-glass" href="#contact">Contact Us</a></div></div>
+            <div class="hero-visual"><div class="visual-ring"></div><div class="visual-card"><i class="fa-solid fa-file-invoice-dollar"></i><span>Utilities made simple</span></div></div>
+          </article>
+          <article class="slide">
+            <div class="hero-copy"><span class="kicker">Knowledge & growth</span><h1>Digital Advisory &amp; <em>Training</em></h1><p>Practical capacity building and technology guidance for people and organizations.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact" data-service="Digital Advisory & Training">Request Service <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-glass" href="#contact">Contact Us</a></div></div>
+            <div class="hero-visual"><div class="visual-ring"></div><div class="visual-card"><i class="fa-solid fa-chalkboard-user"></i><span>Build digital capacity</span></div></div>
+          </article>
+          <article class="slide">
+            <div class="hero-copy"><span class="kicker">Corporate payments</span><h1>Corporate Payroll &amp; <em>Bulk Disbursement</em></h1><p>Organized salary and bulk payment solutions for companies and institutions.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact" data-service="Corporate Payroll & Bulk Payment">Request Service <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-glass" href="#contact">Contact Us</a></div></div>
+            <div class="hero-visual"><div class="visual-ring"></div><div class="visual-card"><i class="fa-solid fa-building-columns"></i><span>Corporate disbursement</span></div></div>
+          </article>
+          <article class="slide">
+            <div class="hero-copy"><span class="kicker">Connection everywhere</span><h1>Starlink Installation &amp; <em>Telecom Gear</em></h1><p>Starlink installation, routers, connectivity equipment and setup support.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact" data-service="Starlink & Telecom Solutions">Request Service <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-glass" href="#contact">Contact Us</a></div></div>
+            <div class="hero-visual"><div class="visual-ring"></div><div class="visual-card"><i class="fa-solid fa-satellite-dish"></i><span>Stay connected</span></div></div>
+          </article>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-arrow prev-slide" type="button" aria-label="Previous slide"><i class="fa-solid fa-arrow-left"></i></button>
+          <div class="dots" aria-label="Choose slide"><button class="dot active" type="button" aria-label="Slide 1"></button><button class="dot" type="button" aria-label="Slide 2"></button><button class="dot" type="button" aria-label="Slide 3"></button><button class="dot" type="button" aria-label="Slide 4"></button><button class="dot" type="button" aria-label="Slide 5"></button></div>
+          <button class="slider-arrow next-slide" type="button" aria-label="Next slide"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-heading reveal"><span class="kicker">Our expertise</span><h2>Five ways we move business forward.</h2><p>Practical support, clear communication and dependable delivery.</p></header>
+        <div class="services-carousel" aria-label="Services carousel">
+        <div class="services-grid">
+          <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon"><i class="fa-solid fa-credit-card"></i></div><h3>Moniepoint BRM &amp; POS</h3><ul><li>POS terminals</li><li>Agent onboarding</li><li>Operations &amp; escalations</li></ul><a class="card-link" href="#contact" data-service="Moniepoint BRM & POS">Request Service <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div><h3>Bill Payments</h3><ul><li>WAEC tokens &amp; JAMB</li><li>NEPA/electricity &amp; TV</li><li>Airtime &amp; data</li></ul><a class="card-link" href="#contact" data-service="Bill Payments">Request Service <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon"><i class="fa-solid fa-chalkboard-user"></i></div><h3>Digital Advisory &amp; Training</h3><ul><li>Capacity building</li><li>Technology literacy</li><li>Digital guidance</li></ul><a class="card-link" href="#contact" data-service="Digital Advisory & Training">Request Service <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="service-card reveal"><span class="service-number">04</span><div class="service-icon"><i class="fa-solid fa-money-check-dollar"></i></div><h3>Corporate Payroll &amp; Bulk Payment</h3><ul><li>Salary disbursement</li><li>Organization payments</li><li>Bulk transfers</li></ul><a class="card-link" href="#contact" data-service="Corporate Payroll & Bulk Payment">Request Service <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="service-card reveal"><span class="service-number">05</span><div class="service-icon"><i class="fa-solid fa-satellite-dish"></i></div><h3>Starlink &amp; Telecom Solutions</h3><ul><li>Starlink installation</li><li>Router sales &amp; setup</li><li>SIM cards &amp; connectivity gear</li></ul><a class="card-link" href="#contact" data-service="Starlink & Telecom Solutions">Request Service <i class="fa-solid fa-arrow-right"></i></a></article>
+        </div>
+        <div class="services-slider-controls"><button class="services-arrow services-prev" type="button" aria-label="Previous service"><i class="fa-solid fa-arrow-left"></i></button><div class="services-dots" aria-label="Choose service"><button class="active" type="button" aria-label="Service 1"></button><button type="button" aria-label="Service 2"></button><button type="button" aria-label="Service 3"></button><button type="button" aria-label="Service 4"></button><button type="button" aria-label="Service 5"></button></div><button class="services-arrow services-next" type="button" aria-label="Next service"><i class="fa-solid fa-arrow-right"></i></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-art reveal"><div class="about-badge"><i class="fa-solid fa-shield-halved"></i><strong>RC<br>7484244</strong></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div></div>
+        <div class="about-copy reveal"><span class="kicker">About Sunaya</span><h2>Practical services.<br><em>Reliable delivery.</em></h2><p>Sunaya General Services Ltd, RC - 7484244, delivers accessible payment, technology, corporate disbursement and connectivity solutions with a practical, customer-focused approach.</p>
+          <div class="stats-grid"><div class="stat"><strong data-count="5" data-suffix="+">5+</strong><span>Core Services</span></div><div class="stat"><strong>7484244</strong><span>RC Verified</span></div><div class="stat"><strong>Fast</strong><span>Disbursement</span></div><div class="stat"><strong>24/7</strong><span>Support</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-heading reveal"><span class="kicker">Start a conversation</span><h2>Tell us how we can help.</h2></header>
+        <div class="contact-card reveal">
+          <aside class="contact-info"><span class="kicker">Get in touch</span><h2>Let’s connect.</h2><p>Reach us directly or send a prepared request.</p>
+            <div class="contact-list">
+              <a class="contact-item" href="https://maps.google.com/?q=No. 5 Yankari Shopping Complex, Ganjuwa Area" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span><small>Address</small>No. 5 Yankari Shopping Complex, Ganjuwa Area, Opp. Ministry of Education</span></a>
+              <a class="contact-item" href="tel:+2348137107141"><i class="fa-solid fa-phone"></i><span><small>Phone</small>+234 813 710 7141</span></a>
+              <a class="contact-item" href="mailto:Sunayageneralservicesltd@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>Email</small>Sunayageneralservicesltd@gmail.com</span></a>
+              <div class="contact-item"><i class="fa-solid fa-certificate"></i><span><small>Registration</small>RC - 7484244</span></div>
+            </div>
+          </aside>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field"><label for="fullName">Full Name</label><input id="fullName" name="fullName" autocomplete="name" required></div>
+            <div class="form-row"><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required></div><div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="+234 813 710 7141" autocomplete="tel" required></div></div>
+            <div class="field"><label for="service">Service Needed</label><select id="service" name="service" required><option value="">Select a service</option><option>Moniepoint BRM & POS</option><option>Bill Payments</option><option>Digital Advisory & Training</option><option>Corporate Payroll & Bulk Payment</option><option>Starlink & Telecom Solutions</option><option>General Inquiry</option></select></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            <div class="form-actions"><button class="btn btn-primary" id="emailSubmit" type="button"><i class="fa-solid fa-envelope"></i> Send via Email</button><button class="btn whatsapp" id="whatsappSubmit" type="button"><i class="fa-brands fa-whatsapp"></i> Send via WhatsApp</button></div>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer>
+    <div class="container footer-grid"><div><a class="footer-brand" href="#home">SUNAYA</a><p>Sunaya General Services Ltd<br>RC - 7484244</p></div><div><h3>Quick links</h3><nav class="footer-links" aria-label="Footer navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div><div><h3>Contact</h3><p><a href="tel:+2348137107141">+234 813 710 7141</a><br><a href="mailto:Sunayageneralservicesltd@gmail.com">Sunayageneralservicesltd@gmail.com</a></p></div></div>
+    <div class="container copyright">© 2026 Sunaya General Services Ltd. All Rights Reserved.</div>
+  </footer>
 </body>
 </html>
